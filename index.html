@@ -11,6 +11,7 @@ main{max-width:980px;margin:0 auto;padding:28px 18px 60px}h1{font-size:1.7rem;ma
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:14px 0}.rank{display:inline-block;background:var(--acc);color:#fff;border-radius:6px;padding:1px 9px;font-weight:700;margin-right:6px}
 .warn{color:var(--warn);font-weight:600}ul{padding-left:1.2em}a{color:var(--acc)}#t{position:fixed;top:12px;right:12px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:6px 10px;cursor:pointer}
 small{font-size:.85rem}
+.cp{border:1px solid var(--acc);background:var(--card);color:var(--acc);border-radius:6px;padding:3px 10px;cursor:pointer;font-weight:600}.cp.ok{background:var(--acc);color:#fff}code{font-size:.9rem}
 </style></head><body>
 <button id="t" onclick="document.documentElement.classList.toggle('dark');localStorage.t=document.documentElement.classList.contains('dark')?'d':''">Dark / Light</button>
 <script>if(localStorage.t==='d')document.documentElement.classList.add('dark')</script>
@@ -24,32 +25,46 @@ small{font-size:.85rem}
 <h2>A. Firms that help victims recover crypto lost to SCAMS</h2>
 <p class="mut">These firms take cases from scam victims (fake platforms, romance and "pig-butchering" scams, and hacks): they trace the funds, then work with exchanges and police to freeze them, and hand the case over to lawyers. Analytics-only vendors and wallet-password recovery (KeychainX) are left out.</p>
 <table>
-<tr><th>Country</th><th>Company</th><th>What they do for scam victims</th></tr>
-<tr><td>UK</td><td><b>Grant Thornton UK</b></td><td>Co-founded the Crypto Fraud and Asset Recovery network (CFAAR). Has a published case recovering crypto from a romance scam (the "burn and remint" case).</td></tr>
-<tr><td>UK</td><td><b>Begbies Traynor</b></td><td>Digital-asset forensics unit with Chainalysis that traces and recovers funds for clients worldwide.</td></tr>
-<tr><td>UK</td><td><b>Asset Reality</b></td><td>Registered with the FCA. Its alliance with Operation Shamrock aims to get stolen funds back to victims faster, working through police.</td></tr>
-<tr><td>UK / global</td><td><b>Kroll</b></td><td>Crypto investigations and asset recovery. Partnered with Coinfirm to help users recover lost or stolen crypto.</td></tr>
-<tr><td>UK</td><td><b>Irwin Mitchell · Lewis Silkin</b> (law firms)</td><td>Bring civil claims to recover crypto across borders: freezing orders, and court orders forcing exchanges to disclose account holders.</td></tr>
-<tr><td>CH</td><td><b>Recoveris</b> (Zug)</td><td>Turns blockchain tracing into court evidence and works with exchanges and authorities to freeze funds. Recovery partner of Global Ledger.</td></tr>
-<tr><td>CH</td><td><b>Token Recovery</b> (Zug)</td><td>Full digital-asset recovery service since 2024, working across countries.</td></tr>
-<tr><td>CH</td><td><b>Cryptosec / Crypto Investigators</b> (Zug)</td><td>Crypto asset recovery, litigation support and expert witness work.</td></tr>
-<tr><td>CH</td><td><b>Cipher Rescue Chain</b> (Zug)</td><td>Forensic reports to freeze and recover stolen crypto (self-reported 152 BTC case).</td></tr>
-<tr><td>DE</td><td><b>Kanzlei Herfurtner</b> (law firm)</td><td>Traces crypto transfers and recovers money for crypto-scam victims (runs the "cryptoschutz24" service).</td></tr>
-<tr><td>DE / DACH</td><td><b>A|Q Forensics</b></td><td>Blockchain forensics for victims and prosecutors: a first assessment, then tracing and recovery.</td></tr>
-<tr><td>DE</td><td><b>Crypto-Tracing</b> (anwalt.de)</td><td>Forensics plus legal representation as one package.</td></tr>
-<tr><td>SE / Nordics</td><td><b>Chainar</b> (Stockholm)</td><td>Blockchain investigations plus virtual-asset law (Crystal partner).</td></tr>
-<tr><td>US (works globally)</td><td><b>CipherBlade</b></td><td>Investigations and recovery for cybercrime victims and their lawyers, plus expert testimony.</td></tr>
+<tr><th>Country</th><th>Company</th><th>What they do for scam victims</th><th>Website</th><th></th></tr>
+<tr><td>UK</td><td><b>Grant Thornton UK</b></td><td>Co-founded CFAAR; published romance-scam recovery case</td><td><code>grantthornton.co.uk</code></td><td><button class="cp" data-u="grantthornton.co.uk">Copy</button></td></tr>
+<tr><td>UK</td><td><b>Begbies Traynor</b></td><td>Digital-asset forensics unit with Chainalysis, traces and recovers funds</td><td><code>begbies-traynorgroup.com</code></td><td><button class="cp" data-u="begbies-traynorgroup.com">Copy</button></td></tr>
+<tr><td>UK</td><td><b>Asset Reality</b></td><td>FCA-registered; alliance with Operation Shamrock to return stolen funds via police</td><td><code>assetreality.com</code></td><td><button class="cp" data-u="assetreality.com">Copy</button></td></tr>
+<tr><td>UK / global</td><td><b>Kroll</b></td><td>Crypto investigations and asset recovery (partnered with Coinfirm)</td><td><code>kroll.com</code></td><td><button class="cp" data-u="kroll.com">Copy</button></td></tr>
+<tr><td>UK</td><td><b>Irwin Mitchell</b> (law firm)</td><td>Civil crypto-fraud recovery claims</td><td><code>irwinmitchell.com</code></td><td><button class="cp" data-u="irwinmitchell.com">Copy</button></td></tr>
+<tr><td>UK</td><td><b>Lewis Silkin</b> (law firm)</td><td>Cross-border crypto tracing claims: freezing and disclosure orders</td><td><code>lewissilkin.com</code></td><td><button class="cp" data-u="lewissilkin.com">Copy</button></td></tr>
+<tr><td>CH</td><td><b>Recoveris</b> (Zug)</td><td>Court-ready tracing; freezes funds with exchanges and authorities</td><td><code>recoveris.io</code></td><td><button class="cp" data-u="recoveris.io">Copy</button></td></tr>
+<tr><td>CH</td><td><b>Token Recovery</b> (Zug)</td><td>Full digital-asset recovery service since 2024</td><td><code>tokenrecovery.com</code></td><td><button class="cp" data-u="tokenrecovery.com">Copy</button></td></tr>
+<tr><td>CH</td><td><b>Crypto Investigators</b> (Cryptosec, Zug)</td><td>Asset recovery, litigation support, expert witness</td><td><code>cryptoinvestigators.com</code></td><td><button class="cp" data-u="cryptoinvestigators.com">Copy</button></td></tr>
+<tr><td>DE</td><td><b>Kanzlei Herfurtner</b> (law firm)</td><td>Crypto transfer tracing + money back for scam victims (cryptoschutz24)</td><td><code>kanzlei-herfurtner.de</code></td><td><button class="cp" data-u="kanzlei-herfurtner.de">Copy</button></td></tr>
+<tr><td>DE / DACH</td><td><b>A|Q Forensics</b></td><td>Blockchain forensics: first assessment, tracing, recovery</td><td><code>aq-forensics.com</code></td><td><button class="cp" data-u="aq-forensics.com">Copy</button></td></tr>
+<tr><td>DE</td><td><b>CryptoTracing</b></td><td>Investigations and help with crypto fraud; forensics + legal package</td><td><code>crypto-tracing.com</code></td><td><button class="cp" data-u="crypto-tracing.com">Copy</button></td></tr>
+<tr><td>SE / Nordics</td><td><b>Chainar</b> (Stockholm)</td><td>Blockchain investigations + virtual-asset law (Crystal partner)</td><td><code>chainar.se</code></td><td><button class="cp" data-u="chainar.se">Copy</button></td></tr>
+<tr><td>US (global)</td><td><b>CipherBlade</b></td><td>Investigations and recovery for cybercrime victims, expert testimony</td><td><code>cipherblade.com</code></td><td><button class="cp" data-u="cipherblade.com">Copy</button></td></tr>
 </table>
 <p class="mut">The Netherlands and Canada have no reputed consumer-facing recovery firm. Crystal (NL) and BIGG (CA) sell tools to police and banks, not to victims.</p>
 
 <h2>B. Big FESTGELD (fixed-term deposit) players: DE / DACH</h2>
 <table>
-<tr><th>Type</th><th>Company</th><th>Size / note</th></tr>
-<tr><td>Platform</td><td><b>Raisin</b> (ex WeltSparen, renamed Aug 2025)</td><td>Calls itself Germany's biggest savings-rate platform: more than 170 partner banks across Europe (July 2026), more than 330,000 customers, over €75B placed through it (undated). Also runs Raisin UK (fixed-rate bonds) and Raisin NL (deposits).</td></tr>
-<tr><td>Platform</td><td><b>Zinspilot</b> (Raisin group, ex Deposit Solutions)</td><td>Merged into Raisin in 2021. Its Festgeld runs through partner banks.</td></tr>
-<tr><td>Bank + platform</td><td><b>DKB</b> (with Raisin)</td><td>Sells Raisin Festgeld to its own customers: more than 125 partner banks in over 30 countries.</td></tr>
-<tr><td>Comparison sites</td><td><b>Check24 · Verivox · Biallo · Finanztip · Finanzfluss · test.de · finanzen.net · tagesgeldvergleich.net</b></td><td>Where German savers compare Festgeld rates. These sites win the searches.</td></tr>
-<tr><td>Banks with top rates (Jul–Aug 2026)</td><td><b>Pbb direkt · Grenke Bank · Gefa Bank · Alte Leipziger · Nexent Bank · Haitong Bank · Crédit Agricole · FCA Bank · Deutsche Bank</b></td><td>Biallo, €25k for 5 years: Pbb direkt 3.30%, Grenke 3.20%, Gefa 3.10%, Alte Leipziger 3.06%. Top 10-year rate: Nexent 3.65%. Deutsche Bank (the biggest German bank) pays 2.70%.</td></tr>
+<tr><th>Type</th><th>Company</th><th>Size / note</th><th>Website</th><th></th></tr>
+<tr><td>Platform</td><td><b>Raisin</b> (ex WeltSparen)</td><td>Germany's largest savings-rate platform; 170+ partner banks, 330k+ customers, €75B+ placed (undated)</td><td><code>raisin.com</code></td><td><button class="cp" data-u="raisin.com">Copy</button></td></tr>
+<tr><td>Platform</td><td><b>Zinspilot</b> (Raisin group)</td><td>Ex Deposit Solutions; now redirects to Raisin</td><td><code>zinspilot.de</code></td><td><button class="cp" data-u="zinspilot.de">Copy</button></td></tr>
+<tr><td>Bank + platform</td><td><b>DKB</b></td><td>Sells Raisin Festgeld to its customers</td><td><code>dkb.de</code></td><td><button class="cp" data-u="dkb.de">Copy</button></td></tr>
+<tr><td>Comparison</td><td><b>Check24</b></td><td>Comparison portal</td><td><code>check24.de</code></td><td><button class="cp" data-u="check24.de">Copy</button></td></tr>
+<tr><td>Comparison</td><td><b>Verivox</b></td><td>Comparison portal</td><td><code>verivox.de</code></td><td><button class="cp" data-u="verivox.de">Copy</button></td></tr>
+<tr><td>Comparison</td><td><b>Biallo</b></td><td>Festgeld rate comparison</td><td><code>biallo.de</code></td><td><button class="cp" data-u="biallo.de">Copy</button></td></tr>
+<tr><td>Comparison</td><td><b>Finanztip</b></td><td>Consumer finance guide</td><td><code>finanztip.de</code></td><td><button class="cp" data-u="finanztip.de">Copy</button></td></tr>
+<tr><td>Comparison</td><td><b>Finanzfluss</b></td><td>Festgeld comparison</td><td><code>finanzfluss.de</code></td><td><button class="cp" data-u="finanzfluss.de">Copy</button></td></tr>
+<tr><td>Comparison</td><td><b>Stiftung Warentest</b></td><td>Daily-updated Festgeld table</td><td><code>test.de</code></td><td><button class="cp" data-u="test.de">Copy</button></td></tr>
+<tr><td>Comparison</td><td><b>finanzen.net</b></td><td>Festgeld comparison</td><td><code>finanzen.net</code></td><td><button class="cp" data-u="finanzen.net">Copy</button></td></tr>
+<tr><td>Comparison</td><td><b>tagesgeldvergleich.net</b></td><td>Tagesgeld/Festgeld comparison</td><td><code>tagesgeldvergleich.net</code></td><td><button class="cp" data-u="tagesgeldvergleich.net">Copy</button></td></tr>
+<tr><td>Bank</td><td><b>Pbb direkt</b></td><td>3.30% for 5 years (Biallo, €25k)</td><td><code>pbbdirekt.com</code></td><td><button class="cp" data-u="pbbdirekt.com">Copy</button></td></tr>
+<tr><td>Bank</td><td><b>Grenke Bank</b></td><td>3.20% for 5 years</td><td><code>grenke.de</code></td><td><button class="cp" data-u="grenke.de">Copy</button></td></tr>
+<tr><td>Bank</td><td><b>Gefa Bank</b></td><td>3.10% for 5 years</td><td><code>gefa-bank.de</code></td><td><button class="cp" data-u="gefa-bank.de">Copy</button></td></tr>
+<tr><td>Bank</td><td><b>Alte Leipziger</b></td><td>3.06% for 5 years</td><td><code>alte-leipziger.de</code></td><td><button class="cp" data-u="alte-leipziger.de">Copy</button></td></tr>
+<tr><td>Bank</td><td><b>Nexent Bank</b> (NL)</td><td>Top 10-year rate 3.65% (sold in DE via platforms)</td><td><code>nexentbank.nl</code></td><td><button class="cp" data-u="nexentbank.nl">Copy</button></td></tr>
+<tr><td>Bank</td><td><b>CA Auto Bank</b> (ex FCA Bank)</td><td>Festgeld provider on comparison sites</td><td><code>ca-autobank.de</code></td><td><button class="cp" data-u="ca-autobank.de">Copy</button></td></tr>
+<tr><td>Bank</td><td><b>Haitong Bank · Crédit Agricole</b></td><td>Top Festgeld rates (Finanzfluss, Jul 2026), sold through Raisin</td><td><code>raisin.com</code></td><td><button class="cp" data-u="raisin.com">Copy</button></td></tr>
+<tr><td>Bank</td><td><b>Deutsche Bank</b></td><td>Largest German bank; 2.70% Festgeld</td><td><code>deutsche-bank.de</code></td><td><button class="cp" data-u="deutsche-bank.de">Copy</button></td></tr>
 </table>
 
 <h2>Ranking</h2>
@@ -129,4 +144,5 @@ small{font-size:.85rem}
 <li><a href="https://www.grantthornton.co.uk/insights/digital-asset-romance-scam-burn-and-remint-recovery/">Grant Thornton: romance-scam recovery</a> · <a href="https://www.lewissilkin.com/insights/2026/06/08/into-the-ether-chasing-crypto-across-borders-102n1a8">Lewis Silkin</a> · <a href="https://kanzlei-herfurtner.de/cryptoschutz24/">Herfurtner cryptoschutz24</a> · <a href="https://www.anwalt.de/rechtstipps/crypto-tracing-erfahrungen-ihr-experte-fuer-krypto-forensik-und-blockchain-analysen-213701.html">Crypto-Tracing</a> · <a href="https://www.cbinsights.com/company/cipherblade">CipherBlade</a></li>
 <li><a href="https://www.raisin.com/de-de/geldmarkt/">Raisin</a> · <a href="https://www.finanztip.de/weltsparen/">Finanztip: Raisin</a> · <a href="https://www.vergleich.de/zinspilot.html">Zinspilot</a> · <a href="https://www.dkb.de/privatkunden/sparen/weltsparen">DKB × Raisin</a> · <a href="https://www.tagesgeldvergleich.net/zinsbroker-test/weltsparen.html">tagesgeldvergleich.net</a> · <a href="https://www.biallo.de/festgeld/news/deutsches-festgeld-die-besten-zinsen-2025/">Biallo Festgeld</a> · <a href="https://www.echo24.de/welt/zinsen-festgeld-2026-deutsche-banken-mit-starken-zr-94389931.html">echo24 Festgeld 2026</a> · <a href="https://www.finanzfluss.de/festgeldvergleich/">Finanzfluss</a> · <a href="https://www.test.de/Festgeld-4196084-tabelle/top5Angebote/">test.de</a></li>
 </ul></small>
-</main></body></html>
+</main><script>document.addEventListener('click',e=>{const b=e.target.closest('.cp');if(!b)return;const u=b.dataset.u;const done=()=>{b.textContent='Copied';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1200)};if(navigator.clipboard)navigator.clipboard.writeText(u).then(done,()=>{fb(u);done()});else{fb(u);done()}});function fb(t){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}</script>
+</body></html>
